@@ -30,6 +30,7 @@
     <ClInclude Include="src\rendering\gpu_billboard_renderer.h" />
     <ClInclude Include="src\particle\particle_config.h" />
     <ClInclude Include="src\core\gpu_timestamp_query.h" />
+    <ClInclude Include="resource.h" />
   </ItemGroup>
   <ItemGroup>
     <FxCompile Include="shaders\BillboardPixelShader.hlsl" />
@@ -37,5 +38,11 @@
     <FxCompile Include="shaders\GpuParticleUpdateComputeShader.hlsl" />
     <FxCompile Include="shaders\GpuBillboardVertexShader.hlsl" />
     <FxCompile Include="shaders\GpuBillboardDrawArgsComputeShader.hlsl" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="GpuDrivenVFX.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="GpuDrivenVFX.ico" />
   </ItemGroup>
 </Project>

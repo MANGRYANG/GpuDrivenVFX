@@ -1,5 +1,6 @@
 #include "pch.h"
 #include "window.h"
+#include "resource.h"
 
 Window::~Window()
 {
@@ -40,6 +41,18 @@ bool Window::Initialize(HINSTANCE hInstance, int nCmdShow, int width, int height
     wc.hbrBackground = nullptr;
     // 윈도우 클래스명 등록
     wc.lpszClassName = CLASS_NAME;
+
+    // 큰 윈도우 아이콘 설정
+    wc.hIcon = LoadIcon(
+        hInstance,
+        MAKEINTRESOURCE(IDI_ICON1)
+    );
+
+    // 작은 윈도우 아이콘 설정
+    wc.hIconSm = LoadIcon(
+        hInstance,
+        MAKEINTRESOURCE(IDI_ICON1)
+    );
 
     // 윈도우 클래스 등록에 실패한 경우
     if (!RegisterClassExW(&wc))
