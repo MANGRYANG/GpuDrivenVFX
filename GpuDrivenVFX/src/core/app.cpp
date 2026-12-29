@@ -237,7 +237,7 @@ void App::Update()
 
 void App::Render()
 {
-    m_renderer.BeginFrame(0.05f, 0.08f, 0.12f, 1.0f);
+    m_renderer.BeginFrame(0.0f, 0.0f, 0.0f, 1.0f);
 
     // Particle Render 구간 시간 측정 시작
     const auto renderStartTime = std::chrono::steady_clock::now();
